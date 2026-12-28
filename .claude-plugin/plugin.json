@@ -1,7 +1,7 @@
 {
   "name": "north-metric",
   "displayName": "North Metric",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connects Claude Code to North Metric: see which paying customers are likely to churn, work the Queue, and read the Ledger.",
   "author": {
     "name": "North Metric",
